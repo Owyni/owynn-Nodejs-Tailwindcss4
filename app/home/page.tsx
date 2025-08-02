@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Page() {
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center px-4 overflow-hidden">
+    <div className="min-h-screen flex flex-col items-center justify-center overflow-hidden">
       <main>
         <div className="flex items-center max-w-7xl w-full mx-auto justify-between backdrop-blur-md px-8 py-4 flex-col md:flex-row">
           <div className="">
@@ -23,9 +23,9 @@ export default function Page() {
             className="min-w-[300px] h-auto"
           />
         </div>
-        <div className="bg-white/30 backdrop-blur-md shadow-lg rounded-xl px-8 py-4 flex items-center font-sans justify-center max-w-7xl w-full mx-auto mt-6">
+        <div className="bg-white/30 backdrop-blur-md shadow-lg rounded-xl flex items-center font-sans justify-center max-w-7xl w-full mx-auto mt-6">
           <section className="p-8 my-12 mx-auto max-w-2xl">
-            <h2 className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 mb-4">
+            <h2 className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500">
               A little about me
             </h2>
             <p className="text-gray-700 text-lg leading-relaxed">

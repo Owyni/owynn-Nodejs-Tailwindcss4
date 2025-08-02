@@ -38,16 +38,16 @@ const skills = [
 
 const about = () => {
   return (
-    <div className="min-h-screen w-full flex flex-col items-center justify-center px-2 sm:px-4 relative overflow-x-hidden">
+    <div className="min-h-screen w-full flex flex-col items-center justify-center px-2 sm:px-4 relative">
       <Image
         width={600}
         height={400}
         src="/calavera.png"
         alt="Skills-background"
-        className="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none select-none z-0"
+        className="absolute inset-0 w-full h-full object-cover opacity-40 "
         priority
       />
-      <div className="backdrop-blur-md rounded-2xl shadow-xl p-4 sm:p-8 w-full max-w-2xl mt-8 mb-8 relative z-10">
+      <div className="backdrop-blur-xs rounded-2xl shadow-xl p-4 sm:p-8 w-full max-w-2xl mt-8 mb-8 z-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
           {skills.map((skill) => (
             <div
